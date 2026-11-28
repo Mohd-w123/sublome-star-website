@@ -14,15 +14,6 @@
   --body-4: #767676;
 }
 
-@theme inline {
-  --color-brand-blue: var(--brand-blue);
-  --color-brand-blue-dark: var(--brand-blue-dark);
-  --color-brand-orange: var(--brand-orange);
-  --color-surface-gray: var(--surface-gray);
-  --color-surface-light: var(--surface-light);
-  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-
 html {
   scroll-behavior: smooth;
 }
