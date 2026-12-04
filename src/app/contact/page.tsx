@@ -31,22 +31,37 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <Mail className="mt-0.5 h-5 w-5 text-[#F26522] shrink-0" />
                   <div>
-                    <div className="font-semibold text-[#111827]">Commercial &amp; Quotes</div>
-                    <div>{SITE_INFO.email}</div>
+                    <div className="font-semibold text-[#111827]">General &amp; Commercial</div>
+                    <a
+                      href={`mailto:${SITE_INFO.email}`}
+                      className="hover:text-[#003B95] transition-colors"
+                    >
+                      {SITE_INFO.email}
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <Mail className="mt-0.5 h-5 w-5 text-[#003B95] shrink-0" />
                   <div>
-                    <div className="font-semibold text-[#111827]">24/7 Operations Desk</div>
-                    <div>{SITE_INFO.operationsEmail}</div>
+                    <div className="font-semibold text-[#111827]">Customer Support &amp; Operations</div>
+                    <a
+                      href={`mailto:${SITE_INFO.operationsEmail}`}
+                      className="hover:text-[#003B95] transition-colors"
+                    >
+                      {SITE_INFO.operationsEmail}
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <Phone className="mt-0.5 h-5 w-5 text-[#003B95] shrink-0" />
                   <div>
                     <div className="font-semibold text-[#111827]">Direct Telephone</div>
-                    <div>{SITE_INFO.phone} / {SITE_INFO.emergencyPhone}</div>
+                    <a
+                      href={`tel:${SITE_INFO.phone.replace(/\s+/g, "")}`}
+                      className="hover:text-[#003B95] transition-colors"
+                    >
+                      {SITE_INFO.phone}
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { CheckCircle2, ArrowUpRight } from "lucide-react";
+import { CheckCircle2, ArrowUpRight, Phone, Mail, MapPin } from "lucide-react";
 import { SITE_INFO } from "@/data/site-data";
 
 export function Footer() {
@@ -187,15 +187,47 @@ export function Footer() {
           </div>
         </div>
 
+        {/* Corporate Contact Strip */}
+        <div className="mt-12 grid gap-4 rounded-2xl border border-neutral-200 bg-[#F6F6F4] p-5 text-xs text-[#444444] md:grid-cols-3 md:items-center">
+          <div className="flex items-start gap-2.5">
+            <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#F26522]" />
+            <span>{SITE_INFO.headquarters.address}</span>
+          </div>
+          <div className="flex items-center gap-2.5">
+            <Phone className="h-4 w-4 shrink-0 text-[#003B95]" />
+            <a
+              href={`tel:${SITE_INFO.phone.replace(/\s+/g, "")}`}
+              className="font-medium text-[#111827] hover:text-[#003B95] transition-colors"
+            >
+              {SITE_INFO.phone}
+            </a>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <Mail className="h-4 w-4 shrink-0 text-[#F26522]" />
+            <a
+              href={`mailto:${SITE_INFO.operationsEmail}`}
+              className="hover:text-[#003B95] transition-colors"
+            >
+              {SITE_INFO.operationsEmail}
+            </a>
+            <a
+              href={`mailto:${SITE_INFO.email}`}
+              className="hover:text-[#003B95] transition-colors"
+            >
+              {SITE_INFO.email}
+            </a>
+          </div>
+        </div>
+
         {/* Bottom Copyright & Brand Bar */}
-        <div className="mt-12 flex flex-col gap-4 border-t border-neutral-200 pt-7 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-4 border-t border-neutral-200 pt-7 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-4">
             <Image
-              src="/images/sublome-star-logo.jpg"
+              src="/images/sublome-star-logo.png"
               alt="Sublome Star Shipping Pvt. Ltd."
-              width={160}
-              height={38}
-              className="h-8 w-auto object-contain mix-blend-multiply"
+              width={1012}
+              height={292}
+              className="h-8 w-auto object-contain"
             />
             <span className="text-xs text-[#666666]">
               &copy; 2026 {SITE_INFO.name} All rights reserved.

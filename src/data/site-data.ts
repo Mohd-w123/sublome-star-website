@@ -2,15 +2,15 @@ export const SITE_INFO = {
   name: "Sublome Star Shipping Pvt. Ltd.",
   shortName: "Sublome Star",
   tagline: "Your Trusted Maritime & Integrated Logistics Partner.",
-  email: "info@sublomestar.com",
-  operationsEmail: "ops@sublomestar.com",
+  email: "info@bluestraitsshipping.com",
+  operationsEmail: "cs@bluestraitsshipping.com",
   complianceEmail: "compliance@sublomestar.com",
-  phone: "+91 22 4890 7400",
-  emergencyPhone: "+91 22 4890 7499",
+  phone: "+91 7700910245",
   headquarters: {
     city: "Mumbai",
     title: "Corporate Headquarters — Mumbai",
-    address: "Suite 604, Maritime Trade Tower, Sector 11, CBD Belapur, Navi Mumbai 400614, India",
+    address:
+      "Office No. 214, 2nd Floor, Sahara Cargo Estate, Near JB Nagar Circle, Next to Cafe Coffee Day, Andheri (E), Mumbai 400099, India",
     hours: "Mon–Sat: 09:00 – 19:00 IST (24/7 Vessel & Port Ops Desk)",
   },
   offices: [
@@ -18,9 +18,10 @@ export const SITE_INFO = {
       location: "Mumbai (HQ)",
       country: "India",
       role: "Corporate HQ & Chartering Desk",
-      address: "Suite 604, Maritime Trade Tower, CBD Belapur, Navi Mumbai 400614",
-      phone: "+91 22 4890 7400",
-      email: "mumbai@sublomestar.com",
+      address:
+        "Office No. 214, 2nd Floor, Sahara Cargo Estate, Near JB Nagar Circle, Next to Cafe Coffee Day, Andheri (E), Mumbai 400099",
+      phone: "+91 7700910245",
+      email: "info@bluestraitsshipping.com",
     },
     {
       location: "Nhava Sheva (JNPT)",

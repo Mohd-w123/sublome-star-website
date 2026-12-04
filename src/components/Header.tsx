@@ -46,12 +46,12 @@ export function Header() {
         {/* Brand Logo */}
         <Link href="/" className="flex items-center shrink-0" aria-label="Sublome Star Shipping Home">
           <Image
-            src="/images/sublome-star-logo.jpg"
+            src="/images/sublome-star-logo.png"
             alt="Sublome Star Shipping Pvt. Ltd."
-            width={220}
-            height={52}
-            priority
-            className="h-10 w-auto sm:h-12 object-contain mix-blend-multiply"
+            width={1012}
+            height={292}
+            preload
+            className="h-10 w-auto sm:h-12 object-contain"
           />
         </Link>
 

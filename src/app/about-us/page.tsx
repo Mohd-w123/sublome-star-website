@@ -38,7 +38,7 @@ export default function AboutUsPage() {
               Your Trusted, Independent Logistics Partner
             </h2>
             <p className="mt-5 text-base leading-relaxed text-[#444444]">
-              Founded in 2014 and headquartered in Navi Mumbai, Sublome Star Shipping Pvt. Ltd.
+              Founded in 2014 and headquartered in Mumbai, Sublome Star Shipping Pvt. Ltd.
               has evolved from a specialized ocean freight and customs agency into a full-spectrum
               multimodal supply chain partner.
             </p>
